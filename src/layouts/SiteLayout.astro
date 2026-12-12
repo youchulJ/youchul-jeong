@@ -69,8 +69,11 @@ const base = import.meta.env.BASE_URL;
   .skip-link { position: absolute; top: -80px; left: 20px; background: white; padding: 8px; }
   .skip-link:focus { top: 12px; }
   @media (min-width: 900px) {
-    /* Reserve space for a future portrait on the left without pushing the text too far right. */
-    main, footer { width: 660px; margin-left: calc(50% - 282px); margin-right: calc(50% - 378px); }
+    header { width: min(1400px, 91.6%); padding: 30px 0; }
+    /* Leave the space to the left of the profile open for a future portrait. */
+    main, footer { width: 660px; margin-left: calc(50% - 292px); margin-right: calc(50% - 368px); }
+    main { margin-top: 105px; }
+    #profile { margin-bottom: 90px; padding-bottom: 0; border-bottom: 0; }
   }
   @media (max-width: 600px) {
     header { padding: 24px; }
