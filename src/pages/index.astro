@@ -16,10 +16,11 @@ const papers = [...cv.publications].sort((a, b) => Number(b.year) - Number(a.yea
 const presentations = [...cv.presentations].sort((a, b) => Number(b.year) - Number(a.year) || months.indexOf(b.month) - months.indexOf(a.month));
 ---
 <SiteLayout active="home">
-    <main>
+    <main class="home-content">
       <section id="profile" aria-labelledby="profile-heading">
         <h1 id="profile-heading">Profile</h1>
-        <p>Youchul Jeong is a Ph.D. candidate in Marine Science at the University of the Aegean and a member of the <a href="https://mrsg.aegean.gr/" target="_blank" rel="noopener noreferrer">Marine Remote Sensing Group (MRSG)</a>. He is also an External Ph.D. candidate with the <a href="https://meo-lab.com/" target="_blank" rel="noopener noreferrer">Machine Learning in Earth Observation (MEO) Lab</a> at the University of Bonn.</p>
+        <p>Youchul Jeong is a Ph.D. candidate in Marine Science at the University of the Aegean.</p>
+        <p>He is a member of the <a href="https://mrsg.aegean.gr/" target="_blank" rel="noopener noreferrer">Marine Remote Sensing Group (MRSG)</a>. He is also an External Ph.D. candidate with the <a href="https://meo-lab.com/" target="_blank" rel="noopener noreferrer">Machine Learning in Earth Observation (MEO) Lab</a> at the University of Bonn.</p>
         <p>His research focuses on detecting floating marine debris using satellite and UAV imagery, remote sensing, and machine learning.</p>
         <div class="contact" aria-label="Contact and professional profiles">
           <a href={`https://www.linkedin.com/in/${cv.linkedin}`} target="_blank" rel="noopener noreferrer">LinkedIn</a><span aria-hidden="true"> / </span>
